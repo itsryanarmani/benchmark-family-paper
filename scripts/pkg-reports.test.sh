@@ -148,12 +148,12 @@ for pkg in pkgs:
             if buf: paras.append(" ".join(buf)); buf = []
         else: buf.append(ln.strip())
     if buf: paras.append(" ".join(buf))
-    in_q = False  # 4. banned wording outside quotes ("Independent researcher" is the required affiliation)
+    in_q = False  # 4. banned wording outside quotes ("AI Researcher, Mozilla" is the required affiliation)
     for ln in lines:
         if "\\begin{quote}" in ln: in_q = True; continue
         if "\\end{quote}" in ln: in_q = False; continue
         if in_q: continue
-        if banned.search(ln.replace("Independent researcher", "")): bad.append(f"{pkg}: banned wording: {ln.strip()[:70]}")
+        if banned.search(ln.replace("AI Researcher, Mozilla", "")): bad.append(f"{pkg}: banned wording: {ln.strip()[:70]}")
         if not ln.lstrip().startswith("%") and slogan.search(ln): bad.append(f"{pkg}: 'X, not Y' or overclaimed label: {ln.strip()[:70]}")
     for para in paras: seed_check(para, macrov, "report.tex")
     seed_check(meta.get("abstract", ""), {}, "meta.json")

@@ -29,7 +29,7 @@ files: `paper/main.tex`, `paper/main-dmlr.tex`,
   the touched files for digits outside macro names, versions,
   dates and DOIs.
 - Prose regressions: em/en dash, banned words ("novel", "robust",
-  "comprehensive", "independent" outside "independent researcher"),
+  "comprehensive", "independent" outside "AI Researcher, Mozilla"),
   "X, not Y" slogans and "rubber stamp" are grepped on the touched
   files.
 - Build or reference breakage: both PDFs build twice under a fixed

@@ -118,7 +118,7 @@ fi
 if grep -inE '\b(novel|robust|comprehensive)\b' $TOUCHED; then
   echo "banned word found above"; exit 1
 fi
-if grep -inE '\bindependent\b' $TOUCHED | grep -vi 'independent researcher'; then
+if grep -inE '\bindependent\b' $TOUCHED | grep -vi 'AI Researcher, Mozilla'; then
   echo "independent used outside the affiliation"; exit 1
 fi
 if grep -nF ', not ' $TOUCHED; then

@@ -59,7 +59,7 @@ if grep -nP '[\x{2013}\x{2014}]|---' $TOUCHED; then
   echo "em/en dash found above"; exit 1
 fi
 if grep -inE '\b(novel|robust|comprehensive|independent)\b' $TOUCHED \
-    | grep -vi 'independent researcher'; then
+    | grep -vi 'AI Researcher, Mozilla'; then
   echo "banned word found above"; exit 1
 fi
 if grep -nF ', not ' $TOUCHED; then

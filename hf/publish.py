@@ -248,7 +248,7 @@ deterministic grader. See PROVENANCE.md for contamination notes.
 
 ```bibtex
 @misc{{{pkg.replace('-', '_')},
-  author = {{Pooria Arab}},
+  author = {{Ryan Armani}},
   title = {{{name} task data}},
   year = {{2026}},
   url = {{https://github.com/{GITHUB_ORG}/{pkg}}}
@@ -336,14 +336,14 @@ def build_croissant(pkg: str, entry: dict, stats: dict, files: list[str],
         "name": name, "description": entry.get("tagline", ""),
         "url": hf_url, "sameAs": [repo_url, entry.get("docs", "")],
         "license": license_url(licence),
-        "creator": {"@type": "Person", "name": "Pooria Arab",
+        "creator": {"@type": "Person", "name": "Ryan Armani",
                     "url": f"https://github.com/{GITHUB_ORG}"},
         "datePublished": entry.get("created", ""),
         "dateModified": entry.get("updated", ""),
         "version": entry.get("version", ""), "inLanguage": "en",
         "keywords": [pkg, "llm-evaluation", "benchmark"],
         "isAccessibleForFree": True,
-        "citeAs": (f"@misc{{{pkg}, author={{Pooria Arab}}, title={{{name}}}, "
+        "citeAs": (f"@misc{{{pkg}, author={{Ryan Armani}}, title={{{name}}}, "
                    f"year={{2026}}, url={{{repo_url}}}}}"),
         "distribution": distribution,
         "recordSet": [{"@type": "cr:RecordSet", "name": "tasks",
