@@ -1,8 +1,8 @@
 # Hugging Face publishing
 
 Tools that publish each `benchmark-*` package's public task data to
-`huggingface.co/datasets/pooria/<package>` and keep the
-[AI Benchmark Index](https://huggingface.co/collections/pooria/ai-benchmark-index)
+`huggingface.co/datasets/ryanarmani/<package>` and keep the
+[AI Benchmark Index](https://huggingface.co/collections/ryanarmani/ai-benchmark-index)
 collection in sync.
 
 ## Publish a new benchmark's dataset
@@ -14,7 +14,7 @@ collection in sync.
    Croissant file with `mlcroissant` (required - the run fails without it).
    Fix the source repo, not the staging folder, when something looks wrong.
 3. Publish: `python3 hf/publish.py`. Creates the public dataset repo under
-   `pooria/` if missing, merges any fields Hugging Face auto-generated after
+   `ryanarmani/` if missing, merges any fields Hugging Face auto-generated after
    the previous upload into `croissant.json`, uploads the staging folder in
    one commit, and adds the dataset to the collection. Re-running is
    idempotent: `upload_folder` passes `delete_patterns="*"`, so files
@@ -37,7 +37,7 @@ is rejected.
   (`pip install --user huggingface_hub mlcroissant`; add
   `--break-system-packages` on PEP 668 managed systems).
 - `npx` for `<package> index-entry --json`, `git` for cloning.
-- A write token for the `pooria` account in `HF_TOKEN` or
+- A write token for the `ryanarmani` account in `HF_TOKEN` or
   `~/.config/agents/hf-token`. Never print or commit it.
 
 ## Gotchas
@@ -67,4 +67,4 @@ is rejected.
 - **Card facts.** Everything in `README.md` comes from the repo files and
   `npx <package> index-entry --json`; nothing is hand-written per package.
 - **Collections are by title.** The sync looks up the collection by title
-  under `pooria`; renames break idempotence.
+  under `ryanarmani`; renames break idempotence.

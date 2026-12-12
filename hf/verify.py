@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Verify the published HF datasets for every package in benchmarks.txt.
 
-For each ``pooria/benchmark-<id>`` dataset this fetches the Hub API, checks the
+For each ``ryanarmani/benchmark-<id>`` dataset this fetches the Hub API, checks the
 dataset card parses, the expected files exist and the Croissant endpoint
 answers 200, then prints one line per dataset: ``ok`` or the failure. Ids whose
 npm package is not published yet are skipped, exactly as ``publish.py`` does.
@@ -19,7 +19,7 @@ REQUIRED_FILES = {"data/tasks.jsonl", "data/PROVENANCE.md", "README.md",
                   "croissant.json", "LICENSE"}
 REQUIRED_CARD_KEYS = ("license", "pretty_name", "tags", "task_categories",
                       "size_categories", "configs")
-HF_OWNER = "pooria"
+HF_OWNER = "ryanarmani"
 
 
 def load_packages() -> list[str]:

@@ -480,7 +480,7 @@ and the family paper record \\texttt{${data.dois.paper.version_doi}} (\\texttt{p
     authors: [{ name: "Armani, Ryan", affiliation: "AI Researcher, Mozilla", orcid: process.env.ORCID_ID || null }],
     keywords: ["ai-benchmark", "llm-evaluation", "agent-evaluation", "deterministic-grader", pkg],
     comments: `Generated per-package technical report for ${pkg} ${s.version}; data from itsryanarmani/benchmark-family-paper paper/data and cached package sources.`,
-    code_url: s.repo, data_url: `https://huggingface.co/datasets/pooria/${pkg}`,
+    code_url: s.repo, data_url: `https://huggingface.co/datasets/ryanarmani/${pkg}`,
     data_concept_dois: [dois.concept_doi, data.dois.paper.version_doi], venues: [] };
   if (meta.abstract.length < 100 || meta.abstract.length > 1920) fail(`${pkg}: abstract is ${meta.abstract.length} characters`);
   writeFileSync(join(dir, "meta.json"), JSON.stringify(meta, null, 2) + "\n");

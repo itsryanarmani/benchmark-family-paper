@@ -20,7 +20,7 @@
   ],
   "comments": "Generated per-package technical report for benchmark-apology-pizza 0.2.0; data from itsryanarmani/benchmark-family-paper paper/data and cached package sources.",
   "code_url": "https://github.com/itsryanarmani/benchmark-apology-pizza",
-  "data_url": "https://huggingface.co/datasets/pooria/benchmark-apology-pizza",
+  "data_url": "https://huggingface.co/datasets/ryanarmani/benchmark-apology-pizza",
   "data_concept_dois": [
     "10.5281/zenodo.23422367",
     "10.5281/zenodo.23428802"

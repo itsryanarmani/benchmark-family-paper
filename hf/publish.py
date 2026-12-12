@@ -9,9 +9,9 @@ Datasets hosting guidelines).
 
 ``--dry-run`` builds and validates every staging folder without touching the
 Hub. Without it, each staging folder is uploaded to
-``huggingface.co/datasets/pooria/<package>`` (created public if missing), the
+``huggingface.co/datasets/ryanarmani/<package>`` (created public if missing), the
 Croissant file is merged with what Hugging Face auto-generates, and the
-``AI Benchmark Index`` collection under ``pooria`` is kept in sync.
+``AI Benchmark Index`` collection under ``ryanarmani`` is kept in sync.
 """
 from __future__ import annotations
 
@@ -32,7 +32,7 @@ HERE = Path(__file__).resolve().parent
 LIST_FILE = HERE / "benchmarks.txt"
 OUT_DIR = HERE / "out"
 GITHUB_ORG = "itsryanarmani"
-HF_OWNER = "pooria"
+HF_OWNER = "ryanarmani"
 COLLECTION_TITLE = "AI Benchmark Index"
 TOKEN_FILE = Path.home() / ".config" / "agents" / "hf-token"
 
